@@ -1,0 +1,33 @@
+{
+	"name": "js-datatype-test-lab",
+	"version": "1.0.0",
+	"description": "JavaScript Data Types Foundation Lab - Beginner-level exercises to explore built-in methods of String, Number, Array, and Object through simple Indian-themed stories.",
+	"main": "index.js",
+	"scripts": {
+		"test": "NODE_OPTIONS=--experimental-vm-modules jest",
+		"test:watch": "NODE_OPTIONS=--experimental-vm-modules jest --watchAll",
+		"test:win": "set NODE_OPTIONS=--experimental-vm-modules&& jest",
+		"test:win:watch": "set NODE_OPTIONS=--experimental-vm-modules&& jest --watchAll"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/arkogain/Js-DataType-Test-lab.git"
+	},
+	"keywords": [
+		"javascript",
+		"datatypes",
+		"foundation",
+		"lab",
+		"education"
+	],
+	"author": "Arko Gain",
+	"license": "MIT",
+	"type": "module",
+	"bugs": {
+		"url": "https://github.com/arkogain/Js-DataType-Test-lab/issues"
+	},
+	"homepage": "https://github.com/arkogain/Js-DataType-Test-lab#readme",
+	"devDependencies": {
+		"jest": "^30.5.2"
+	}
+}
